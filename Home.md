@@ -1,3 +1,8 @@
+Be Happy International
+
+* [BeHappy2day](https://www.behappy2day.com/)
+* [AsianSingles2day](https://www.asiansingles2day.com/)
+
 Sono RC LP
 
 * [RomanceCompass](https://romancecompass.com/)
