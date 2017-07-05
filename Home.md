@@ -1,3 +1,10 @@
+Qpid Network
+
+* [CharmDate](http://www.charmdate.com/)
+* [ChnLove](http://www.chnlove.com/)
+* [iDateAsia](http://www.idateasia.com/)
+* [LatamDate](http://www.latamdate.com/)
+
 Be Happy International
 
 * [BeHappy2day](https://www.behappy2day.com/)
