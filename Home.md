@@ -8,8 +8,7 @@ SOL Networks Limited
 Qpid Network
 
 * [CharmDate](http://www.charmdate.com/)
-* [ChnLove](http://www.chnlove.com/)
-* [iDateAsia](http://www.idateasia.com/)
+* [AsiaMe](http://www.asiame.com/)
 * [LatamDate](http://www.latamdate.com/)
 
 Dream Marriage
