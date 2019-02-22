@@ -1,7 +1,7 @@
 SOL Networks Limited
 
-* [AnastasiaDate](http://www.anastasiadate.com/)
-* [AsianDate](http://www.asiandate.com/)
+* [AnastasiaDate](https://www.anastasiadate.com/)
+* [AsianDate](https://www.asiandate.com/)
 * [AmoLatina](https://www.amolatina.com/)
 * [ArabianDate](https://www.arabiandate.com/)
 
